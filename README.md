@@ -74,7 +74,7 @@ npm run dev
 
 Visit:
 
-http://localhost:5173/
+https://reactify-aliza.netlify.app
 
 ##  Project Goals
 
